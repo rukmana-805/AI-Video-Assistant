@@ -1,0 +1,81 @@
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# ==========================
+# VS Code
+# ==========================
+.vscode/
+
+# ==========================
+# OS Files
+# ==========================
+.DS_Store
+Thumbs.db
+
+# ==========================
+# Logs
+# ==========================
+*.log
+
+# ==========================
+# Python Cache
+# ==========================
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ==========================
+# Build
+# ==========================
+build/
+dist/
+*.egg-info/
+
+# ==========================
+# ChromaDB
+# ==========================
+vector_db/
+chroma.sqlite3
+
+# ==========================
+# Downloaded Audio / Videos
+# ==========================
+downloads/
+downloades/
+
+# ==========================
+# Temporary Files
+# ==========================
+*.wav
+*.mp3
+*.mp4
+*.webm
+*.m4a
+
+# ==========================
+# Jupyter
+# ==========================
+.ipynb_checkpoints/
+
+# ==========================
+# Secrets
+# ==========================
+*.pem
+*.key
+*.crt
